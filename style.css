@@ -1,0 +1,187 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+body{
+    padding: 30px;
+    margin:0;
+    background-color: #f4f4f4;
+}
+
+#fundo{
+    width: 100%;
+    min-height: calc(100vh - 60px);
+    background-color: white;
+    border-radius: 40px;
+}
+
+#topo{
+    border-bottom: 1px solid #454545;
+    height: 80px;
+    padding-right: 40px;
+    padding-left: 40px;
+}
+
+#topo #logo {
+    float: left;
+}
+
+#topo #logo img{
+    height: 80px;
+}
+
+#topo #menu{
+    float: right;
+    font-size: 18px;
+    margin-right: 40px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#topo #menu a{
+    text-decoration: none;
+    color: black;
+    line-height: 80px;
+}
+
+#topo #menu a + a{
+    margin-left: 20px;
+}
+
+#topo #menu a:hover{
+    color: #006dad;
+}
+
+#corpo{
+    padding: 60px;
+}
+
+#corpo .botao{
+    display: inline-block;
+    text-decoration: none; 
+    background-color: #006dad;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: 18px;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+}
+
+#corpo .botao:hover{
+    background-color: #005b8f;
+}
+
+#corpo .esquerda{
+    float: left;
+    width: 40%;
+}
+#corpo .direita{
+    float: right;
+    width: 60%;
+    text-align: right;
+}
+
+#corpo h1{
+    margin: 0;
+    text-transform: uppercase;
+    color: #333;
+    font-weight: normal;
+}
+
+#corpo h1 .titulo1{
+    font-size: 80px;
+    font-weight: bold;
+}
+
+#corpo h1 .titulo2{
+    font-size: 40px;
+}
+
+#corpo p{
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: normal;
+}
+
+#corpo #inicio p{
+    font-size: 50px;
+    line-height: 55px;
+}
+
+#corpo #inicio .botao{
+    font-size: 30px;
+    padding: 15px 30px;
+    margin-top: 30px auto;
+    font-weight: bold;
+}
+
+#corpo #formulario form input, #corpo #formulario form textarea{
+    font-size: 16px;
+    font-weight: normal;
+    border-radius: 20px;
+    min-height: 30px;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px 15px;
+    border:1px solid #333;
+    display: block;
+    color: #333;
+}
+
+#corpo #formulario form input::placeholder, #corpo #formulario form textarea::placeholder{
+    color: #6993aa;
+    text-transform: uppercase;
+    font-weight: normal;
+}
+
+#corpo #formulario form input:focus, #corpo #formulario form textarea:focus{
+    outline: none;
+    border: 1px solid #006dad;
+}
+
+#corpo #formulario form textarea{
+    min-height: 100px;
+    resize: none;
+}
+
+#corpo #tabela_servicos h1 .titulo1{
+    font-size: 80px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+#corpo #tabela_servicos{
+    margin: 0 auto;
+    width: 100%;
+    text-align: left;
+    background-color: white;
+}
+
+.tabela{
+    border-collapse: collapse;
+    width: 100%;
+    border:none;
+}
+
+.tabela th {
+    background-color: #0077ff;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.tabela td {
+    border: none;
+    padding: 8px;
+    font-size: 14px;
+}
+
+.tabela tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.tabela tr:hover {
+    background-color: #d6ebff;
+    transition: 0.3s;
+}
